@@ -1,0 +1,53 @@
+body{
+    background-color: whitesmoke;
+    margin: -10px;
+}
+
+nav{
+    background-color: rgb(253, 134, 174);
+    padding: 1rem;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li a{
+    text-decoration: none;
+    color: whitesmoke;
+    padding: 2px;
+
+}
+
+h1{
+    text-align: center;
+    color: rgb(253, 134, 174);
+    margin-top: 2rem;
+}
+
+.campus-image img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    box-shadow: 0 4px, 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 0px;
+}
+
+h2{
+    color: rgb(253, 134, 174);
+    margin-top: 2rem;
+    text-align: center;
+    background-color: whitesmoke;
+    height: 40px;    
+}
+
+.content{
+    padding: 2rem;
+    max-width: 800px;
+    margin-bottom: -10px;
+    background-color: rgb(253, 134, 174);
+    margin: -10px;
+    color: whitesmoke;
+    
+}
