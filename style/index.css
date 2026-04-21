@@ -6,6 +6,9 @@ body{
 nav{
     background-color: rgb(253, 134, 174);
     padding: 1rem;
+    position:sticky;
+    top: 0;
+    z-index: 1000;
 }
 nav ul{
     list-style: none;
@@ -17,6 +20,10 @@ nav ul li a{
     color: whitesmoke;
     padding: 2px;
 
+}
+nav img{
+    height: 50px;
+    width: auto;
 }
 
 h1{
@@ -32,7 +39,11 @@ h1{
     object-fit: cover;
     box-shadow: 0 4px, 10px rgba(0, 0, 0, 0.2);
     margin-bottom: 0px;
+    transition: transform 0.3s ease;
 }
+.campus-image img:hover{
+    transform: scale(1.05);
+}   
 
 h2{
     color: rgb(253, 134, 174);
