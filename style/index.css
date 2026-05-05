@@ -208,5 +208,49 @@ stat: :last-child {
 }
 
 .section-title {
+    font-family: 'playfair display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.75rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--text-dark);
+}
+
+section-divider { 
+    width: 48px;
+    height: 3px;
+    background: (var(--pink));
+    border-radius: 10px;
+    margin: 0 auto 3rem;
+
+}
+
+/* ABOUT */
+.about-section {
+    padding: 5rem 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-grid{
+    display: grid;
+    grid-temaplate-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-text p {
+    font-size: 1.05rem;
+    line-height: 1.85;
+    color: var(--pink);
+    margin-bottom: 1.25rem;
+    font-weight: 300;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+.about-image-wrap {
     
 }
