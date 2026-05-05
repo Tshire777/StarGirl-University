@@ -133,7 +133,7 @@ nav img{
     font-weight: 300;
 }
 
-.hero-cta {
+.hero-button {
     display: inline-block;
     background: var(--pink);
     color: white;
