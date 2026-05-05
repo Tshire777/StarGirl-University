@@ -158,7 +158,7 @@ nav img{
 /* STATS STRIP */
 .stats-strip {
     display: flex;
-    justify-content:flex-start;
+    justify-content:center;
     gap: 0;
     background: white; 
     border-bottom: 1px solid rbga (253, 134, 174; 0.2);
@@ -173,7 +173,7 @@ nav img{
     
 }
 
-stat: :last-child {
+stat: last-child {
     border-right: none;
 }
 
@@ -333,3 +333,79 @@ about-image-wrap img {
     font-weight: 300;
 }
 
+/* ── CTA BANNER ── */
+.cta-banner {
+    background: var(--pink);
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.cta-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.cta-banner p {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.85);
+    max-width: 540px;
+    margin: 0 auto 2.25rem;
+    line-height: 1.7;
+    font-weight: 300;
+}
+
+.cta-btn-outline {
+    display: inline-block;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.85rem 2.2rem;
+    border-radius: 100px;
+    letter-spacing: 0.02em;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.cta-btn-outline:hover {
+    background: white;
+    color: var(--pink);
+    transform: translateY(-2px);
+}
+
+/* ── FOOTER ── */
+footer {
+    background: var(--text-dark);
+    color: rgba(255,255,255,0.55);
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.85rem;
+}
+
+footer span {
+    color: var(--pink);
+}
+
+/* ── ANIMATION ── */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    nav { padding: 0 1.2rem; }
+    nav ul { gap: 0; }
+    nav ul li a { padding: 0.4rem 0.65rem; font-size: 0.82rem; }
+
+    .stats-strip { flex-wrap: wrap; }
+    .stat { max-width: 50%; border-bottom: 1px solid rgba(253,134,174,0.15); }
+
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .about-image-wrap { order: -1; }
+    .about-image-wrap img { height: 280px; }
+
+    .values-grid { grid-template-columns: 1fr; }
